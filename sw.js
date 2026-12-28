@@ -2,7 +2,7 @@
 // Scope-specific cache; never cache user menu data, requests to third parties, or other KLAB8 apps.
 const SCOPE=new URL(self.registration.scope);
 const PREFIX='klab8-menu-studio:'+SCOPE.href+':';
-const CACHE=PREFIX+'2026-12-26-v3';
+const CACHE=PREFIX+'2026-12-28-v4';
 const paths=['index.html','manifest.webmanifest','manifest-menu-studio.webmanifest','icons/icon-192.png','icons/icon-512.png','icons/maskable-512.png','icons/apple-touch-icon.png','icons/favicon-32.png'];
 const URLS=new Set(paths.map(p=>new URL(p,SCOPE).href));
 const INDEX=new URL('index.html',SCOPE).href;
